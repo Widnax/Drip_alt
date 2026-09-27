@@ -213,3 +213,26 @@ export async function saveLanguage(selectedLanguage) {
     console.error('Error when storing language in local storage')
   }
 }
+
+export const pillReminderObservable = Observable()
+setObvWithInitValue('pillReminder', pillReminderObservable, {
+  enabled: false,
+  time: '21:00',
+})
+
+export async function savePillReminder(reminder) {
+  await AsyncStorage.setItem('pillReminder', JSON.stringify(reminder))
+  pillReminderObservable.set(reminder)
+}
+
+export const mucusReminderObservable = Observable()
+setObvWithInitValue('mucusReminder', mucusReminderObservable, {
+  enabled: false,
+  count: 1,
+  times: ['12:00', '17:00', '21:00'],
+})
+
+export async function saveMucusReminder(reminder) {
+  await AsyncStorage.setItem('mucusReminder', JSON.stringify(reminder))
+  mucusReminderObservable.set(reminder)
+}

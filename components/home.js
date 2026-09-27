@@ -24,7 +24,7 @@ import { LocalDate } from '@js-joda/core'
 import { useTranslation } from 'react-i18next'
 
 const Home = ({ navigate, setDate }) => {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
 
   function navigateToCycleDayView() {
     setDate(todayDateString)
@@ -41,7 +41,7 @@ const Home = ({ navigate, setDate }) => {
   const prediction = determinePredictionText(getPredictedMenses(), t)
 
   const cycleDayText = cycleDayNumber
-    ? formatWithOrdinalSuffix(cycleDayNumber)
+    ? formatWithOrdinalSuffix(cycleDayNumber, i18n.language)
     : ''
 
   return (
@@ -65,7 +65,7 @@ const Home = ({ navigate, setDate }) => {
       {isFertilityTrackingEnabled && phase && (
         <View style={styles.line}>
           <AppText style={styles.whiteSubtitle}>
-            {formatWithOrdinalSuffix(phase)}
+            {formatWithOrdinalSuffix(phase, i18n.language)}
           </AppText>
           <AppText style={styles.turquoiseText}>
             {t('labels.home.cyclePhase')}

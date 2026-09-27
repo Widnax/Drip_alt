@@ -1,0 +1,598 @@
+{
+  "bottomMenu": {
+    "calendar": "Calendrier",
+    "chart": "Graphique",
+    "stats": "Stats"
+  },
+  "chart": {
+    "noData": {
+      "buttonText": "Commencer à saisir des données",
+      "description": "Vous n'avez pas encore saisi de données."
+    },
+    "noTemperature": {
+      "description": "Vous n'avez pas encore saisi de données de température."
+    },
+    "tutorial": "Vous pouvez balayer le graphique pour afficher d'autres dates."
+  },
+  "cycleDay": {
+    "bleeding": {
+      "exclude": "Vous pouvez exclure cette valeur s'il ne s'agit pas de saignements menstruels",
+      "heaviness": {
+        "description": "Quelle est l'abondance du saignement ?",
+        "symptoms": {
+          "heavy": "abondant",
+          "light": "léger",
+          "medium": "moyen",
+          "spotting": "spotting"
+        },
+        "title": "abondance"
+      }
+    },
+    "bleedingPrediction": {
+      "day_one": "Vos règles devraient commencer aujourd'hui ou demain.",
+      "day_other": "Vos règles devraient commencer aujourd'hui ou dans les {{count}} prochains jours.",
+      "day_zero": "Vos règles devraient commencer aujourd'hui.",
+      "future": "Vos prochaines règles devraient commencer dans {{start}} à {{end}} jours.",
+      "past": "D'après vos données enregistrées, vos règles devaient commencer entre le {{start}} et le {{end}}."
+    },
+    "cervix": {
+      "exclude": "Vous pouvez exclure cette valeur si vous ne souhaitez pas l'utiliser pour la détection de la fertilité.",
+      "firmness": {
+        "description": "Lorsqu'il est dur, le col peut ressembler au bout de votre nez",
+        "symptoms": {
+          "hard": "dur",
+          "soft": "mou"
+        },
+        "title": "fermeté"
+      },
+      "opening": {
+        "description": "Votre col de l'utérus est-il ouvert ou fermé ?",
+        "symptoms": {
+          "closed": "fermé",
+          "medium": "moyen",
+          "open": "ouvert"
+        },
+        "title": "ouverture"
+      },
+      "position": {
+        "description": "À quelle hauteur dans le vagin se trouve le col de l'utérus ?",
+        "symptoms": {
+          "high": "haut",
+          "low": "bas",
+          "medium": "moyen"
+        },
+        "title": "position"
+      }
+    },
+    "desire": {
+      "intensity": {
+        "description": "Comment évaluez-vous votre désir sexuel ?",
+        "symptoms": {
+          "high": "élevé",
+          "low": "faible",
+          "medium": "moyen"
+        },
+        "title": "Intensité"
+      }
+    },
+    "fertilityStatus": {
+      "fertile": "fertile",
+      "fertileUntilEvening": "La phase fertile se termine ce soir",
+      "infertile": "infertile",
+      "periOvu": "Nous n'avons pas pu détecter à la fois un décalage de température et un changement dans la glaire cervicale ou le col de l'utérus.",
+      "periOvuUntilEvening": "Nous avons détecté un décalage de température (règle de température $t(cycleDay.fertilityStatus.temperatureShift, {\"count\": {{rule}} })), ainsi qu'une modification de la glaire cervicale/du col selon la méthode symptothermique. Ce soir, vous pouvez supposer l'infertilité, mais pensez toujours à vérifier par vous-même. Assurez-vous que les données ont du sens pour vous.",
+      "postOvu": "Nous avons détecté un décalage de température (règle de température $t(cycleDay.fertilityStatus.temperatureShift, {\"count\": {{rule}} })), ainsi qu'une modification de la glaire cervicale/du col selon la méthode symptothermique. Vous pouvez supposer l'infertilité, mais pensez toujours à vérifier par vous-même. Assurez-vous que les données ont du sens pour vous.",
+      "preOvu": "Selon la méthode symptothermique, vous pouvez supposer 5 jours d'infertilité au début de votre cycle, à condition de n'observer aucune valeur fertile de glaire cervicale ou du col de l'utérus.",
+      "temperatureShift_one": "1re exception",
+      "temperatureShift_other": "2e exception",
+      "temperatureShift_zero": "régulière",
+      "unknown": "Nous ne pouvons afficher aucune information sur le cycle car aucune donnée de règles n'a été ajoutée."
+    },
+    "mood": {
+      "feelings": {
+        "description": "Comment vous sentiez-vous aujourd'hui ?",
+        "symptoms": {
+          "angry": "en colère",
+          "anxious": "anxieux·se",
+          "balanced": "équilibré·e",
+          "energetic": "énergique",
+          "fatigue": "fatigué·e",
+          "fine": "bien",
+          "happy": "heureux·se",
+          "other": "autre",
+          "sad": "triste",
+          "stressed": "stressé·e"
+        }
+      }
+    },
+    "mucus": {
+      "exclude": "Vous pouvez exclure cette valeur si vous ne souhaitez pas l'utiliser pour la détection de la fertilité",
+      "feeling": {
+        "description": "Quelle sensation éprouvez-vous à l'entrée du vagin ?",
+        "symptoms": {
+          "dry": "sec",
+          "nothing": "rien",
+          "slippery": "glissant",
+          "wet": "mouillé"
+        },
+        "title": "sensation"
+      },
+      "nfp": {
+        "0": "t",
+        "1": "Ø",
+        "2": "f",
+        "3": "G",
+        "4": "G+"
+      },
+      "texture": {
+        "description": "En observant et en touchant votre glaire cervicale, qu'est-ce qui la décrit le mieux ?",
+        "symptoms": {
+          "creamy": "crémeuse",
+          "eggWhite": "blanc d'œuf",
+          "nothing": "rien"
+        },
+        "title": "texture"
+      }
+    },
+    "note": {
+      "description": "Quelque chose à ajouter pour cette journée ?"
+    },
+    "pain": {
+      "feelings": {
+        "description": "Comment se sentait votre corps aujourd'hui ?",
+        "symptoms": {
+          "backache": "mal de dos",
+          "cramps": "crampes",
+          "headache": "maux de tête",
+          "migraine": "migraine",
+          "nausea": "nausée",
+          "other": "autre",
+          "ovulationPain": "douleur d'ovulation",
+          "tenderBreasts": "poitrine sensible"
+        }
+      }
+    },
+    "sex": {
+      "activity": {
+        "description": "Avez-vous eu une activité sexuelle aujourd'hui ?",
+        "symptoms": {
+          "partner": "avec partenaire",
+          "solo": "solo"
+        }
+      },
+      "contraceptives": {
+        "description": "Avez-vous utilisé un moyen de contraception ?",
+        "symptoms": {
+          "condom": "préservatif",
+          "diaphragm": "diaphragme",
+          "implant": "implant",
+          "iud": "stérilet / DIU",
+          "none": "aucun",
+          "other": "autre",
+          "patch": "patch",
+          "pill": "pilule",
+          "ring": "anneau"
+        }
+      }
+    },
+    "subTitle": "Jour du cycle {{cycleDay}}",
+    "symptomEditModal": {
+      "dataDeleted": "Les données du symptôme ont été supprimées",
+      "dataSaved": "Les données du symptôme ont été enregistrées",
+      "enter": "Saisir",
+      "learnMore": {
+        "generalInfo": {
+          "chartNfp": "Sur le graphique, vous pouvez suivre les signes de fertilité. Lorsqu'un décalage de température valide et un changement de glaire cervicale ou de col de l'utérus sont détectés, une ligne orange s'affiche sur le graphique. Cela indique la fin de la phase péri-ovulatoire et le début de la phase post-ovulatoire.",
+          "cycleRelation": "Cela peut être influencé par vos cycles menstruels et leurs variations hormonales, ou avoir un impact sur ceux-ci.",
+          "excludeExplainer": "Vous pouvez exclure ces valeurs afin qu'elles ne soient pas prises en compte dans les calculs de fertilité.",
+          "nfpThinkForYourselfReminder": "Lorsque vous suivez quotidiennement / régulièrement :\n1. votre température corporelle basale,\n2. votre glaire cervicale OU votre col de l'utérus,\n3. et vos saignements menstruels,\nl'application vous aide à identifier dans quelle phase du cycle menstruel vous vous trouvez.\n\ndrip prédit vos règles et vous aide à appliquer la méthode symptothermique pour l'observation de la fertilité. Mais rappelez-vous que cette application est conçue par des humains, et que les humains font des erreurs. Gardez toujours un esprit critique : « Est-ce que cela a du sens ? ». N'oubliez pas que vous n'avez pas besoin d'une application pour comprendre votre cycle ! Cependant, drip souhaite vous soutenir et rendre le suivi des règles plus facile, plus transparent et plus sûr.\n\nVous trouverez plus d'informations sur la méthode symptothermique sur <0>{{urlText}}</0>.",
+          "noNfpSymptom": "L'application vous permet de suivre ce symptôme à titre informatif, il n'est pris en compte dans aucun calcul. Sur le graphique, vous pouvez vérifier à quelle fréquence vous suivez ce symptôme.\n\nSi vous souhaitez en savoir plus sur la méthode symptothermique utilisée pour le suivi de la fertilité dans l'application, vous pouvez consulter <0>{{urlText}}</0>."
+        },
+        "symptoms": {
+          "bleeding": {
+            "description": "Suivre les saignements menstruels vous permet de connaître le début et la fin d'un cycle menstruel.\nAprès avoir suivi au moins 3 cycles menstruels, drip vous donnera un aperçu de :\n · la durée moyenne de vos cycles (dans « statistiques »)\n· si la durée de vos cycles a varié de manière significative (dans « statistiques » et dans les prédictions de règles)\n· la prédiction de vos 3 prochains cycles avec une plage de 3 ou 5 jours (sur l'écran d'accueil et le « calendrier ») si cette fonctionnalité est activée dans les paramètres de personnalisation.\n\nL'application vous permet de suivre différentes intensités de saignement. Sur le graphique et le calendrier, les saignements sont représentés par différentes nuances de rouge. Plus la couleur est foncée, plus le saignement est abondant. Chaque valeur de saignement non exclue est prise en compte pour le calcul de la fertilité et les prédictions de règles.\n\nL'exclusion de saignements sert à enregistrer un saignement lorsqu'il ne marque pas le début d'un nouveau cycle ou la poursuite des règles, par exemple un saignement provoqué par l'ovulation ou une fausse couche."
+          },
+          "cervix": {
+            "description": "Le col de l'utérus se situe à l'intérieur du corps, au fond du canal vaginal, entre le vagin et l'utérus.\n\nObserver si le col est ouvert ou fermé, ferme ou mou, peut aider à déterminer dans quelle phase du cycle menstruel vous vous trouvez.\n\nPar défaut, le symptôme secondaire utilisé par l'application pour la méthode symptothermique est la glaire cervicale, mais vous pouvez le changer pour le col de l'utérus dans « Paramètres » -> « Personnalisation ».\n\n· Comment identifier un col fertile ?\nUn col fertile est ouvert et mou comme le lobe de votre oreille. À l'inverse, un col infertile est fermé et dur, comme le bout de votre nez. Si le col présente une autre consistance que fermé et dur, drip le considère comme un signe de fertilité. Sur le graphique, un col fertile est coloré en jaune foncé et un col infertile en jaune clair.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.chartNfp)\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.excludeExplainer)"
+          },
+          "desire": {
+            "description": "L'application vous permet de suivre le désir sexuel indépendamment de l'activité sexuelle.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.cycleRelation)"
+          },
+          "mood": {
+            "description": "L'application vous permet de suivre votre humeur.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.cycleRelation)"
+          },
+          "mucus": {
+            "description": "L'observation et le suivi de la glaire cervicale aident à déterminer dans quelle phase du cycle menstruel vous vous trouvez.\n\nPar défaut, le symptôme secondaire utilisé par l'application pour la méthode symptothermique est la glaire cervicale. Vous pouvez modifier cela dans les paramètres de personnalisation.\n\n· Comment identifier une glaire cervicale fertile ?\nObserver la sensation et la texture de votre glaire cervicale au quotidien vous aide à identifier les changements de sa qualité. Les valeurs que vous saisissez pour la sensation et la texture de votre glaire cervicale sont combinées par drip en l'une des cinq catégories de la méthode symptothermique.\n\nDe la qualité la moins fertile à la plus fertile :\n· t = (sensation sèche + aucune texture),\n· ∅ = (aucune sensation + aucune texture),\n· f = (sensation d'humidité + aucune texture),\n· G = (aucune sensation OU sensation d'humidité + texture crémeuse),\n· G+ = (toute sensation + texture blanc d'œuf) OU (sensation glissante + toute texture).\n\nSur le graphique, la glaire cervicale est représentée en bleu : plus la nuance de bleu est foncée, plus la qualité de votre glaire cervicale est fertile.\n\nVeuillez noter que drip ne prend pas encore en charge les « valeurs entre parenthèses » : selon la méthode symptothermique, vous pouvez qualifier une valeur de glaire cervicale en la mettant entre parenthèses pour indiquer qu'elle ne répond pas entièrement aux critères d'une des cinq catégories. Cette fonctionnalité sera disponible ultérieurement.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.chartNfp)\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.excludeExplainer)"
+          },
+          "note": {
+            "description": "Les notes vous permettent de suivre toute information complémentaire que vous souhaitez enregistrer. C'est la seule catégorie qui permet de stocker des informations pour une date future. Cela peut être utile pour vous rappeler un rendez-vous."
+          },
+          "pain": {
+            "description": "L'application vous permet de suivre les différents types de douleurs que vous ressentez.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.cycleRelation)"
+          },
+          "sex": {
+            "description": "L'application vous permet de suivre la sexualité indépendamment du désir sexuel. Vous pouvez faire la distinction entre la masturbation et le sexe avec un ou plusieurs partenaires. Vous pouvez également y enregistrer votre ou vos méthodes contraceptives. Seule l'activité sexuelle sera affichée dans la section « graphique », le violet clair indiquant le sexe solo et le violet foncé le sexe avec partenaire. Saviez-vous qu'avoir un orgasme peut aider à soulager les crampes ?"
+          },
+          "temperature": {
+            "description": "L'un des signes corporels à suivre pour connaître votre statut de fertilité est votre température corporelle basale. La température corporelle varie tout au long du cycle menstruel, elle augmente après l'ovulation.\n\nPar défaut, le symptôme secondaire est la glaire cervicale, mais vous pouvez le remplacer par le col de l'utérus dans « Paramètres » -> « Personnalisation ».\n\n· Qu'est-ce que la température corporelle basale ?\nC'est votre température au repos après être resté·e allongé·e au moins 6 heures. Pour beaucoup, cela correspond au moment du réveil le matin après au moins 6 heures de sommeil, avant de se lever.\n\n· Quel thermomètre utiliser ?\nLe thermomètre doit afficher 2 décimales.\n\n· Comment prendre sa température ?\nVous pouvez prendre la température de manière rectale, vaginale ou orale. Si vous choisissez la voie rectale ou vaginale, la prise doit durer au moins 3 minutes. Si vous choisissez la voie orale, comptez au moins 5 minutes. Choisissez une méthode et conservez la même.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.chartNfp)\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.excludeExplainer)"
+          }
+        },
+        "title": "En savoir plus"
+      },
+      "remove": "Supprimer",
+      "save": "Enregistrer"
+    },
+    "temperature": {
+      "description": "Prenez votre température dès le réveil, avant de sortir du lit",
+      "exclude": "Vous pouvez exclure cette valeur si vous ne souhaitez pas l'utiliser pour la détection de la fertilité",
+      "note": "Y a-t-il un élément qui aurait pu influencer cette valeur, comme un mauvais sommeil ou de l'alcool ?",
+      "time": "Heure",
+      "warning": {
+        "outOfChartRange": "Cette température est trop élevée ou trop basse pour être affichée sur le graphique.",
+        "outOfUserDefinedRange": "Cette température est en dehors de la plage actuelle du graphique. Vous pouvez modifier la plage dans les paramètres."
+      }
+    },
+    "today": "Aujourd'hui"
+  },
+  "labels": {
+    "bleedingPrediction": {
+      "noPrediction": "Dès que vous aurez suivi 3 cycles menstruels, drip fera des prédictions pour les suivants."
+    },
+    "home": {
+      "addDataForToday": "ajouter des données pour aujourd'hui",
+      "cycleDay": " jour de votre cycle",
+      "cyclePhase": " phase du cycle - "
+    }
+  },
+  "links": {
+    "donate": "Faire un don ici",
+    "email": "e-mail",
+    "website": "Site web",
+    "wiki": "notre wiki"
+  },
+  "notifications": {
+    "period": {
+      "channelName": "Rappel de règles"
+    },
+    "temperature": {
+      "channelName": "Rappel de température"
+    },
+    "pill": {
+      "channelName": "Rappel de pilule"
+    },
+    "mucus": {
+      "channelName": "Rappel de glaire cervicale"
+    }
+  },
+  "password": {
+    "backupReminder": {
+      "android": "Une fois le mot de passe mis à jour, l'application redémarrera automatiquement.",
+      "ios": "Une fois le mot de passe mis à jour, l'application se fermera automatiquement. Veuillez la rouvrir manuellement."
+    },
+    "backupReminderChangePassword": {
+      "text": "Par sécurité, veuillez sauvegarder vos données à l'aide de la fonction d'exportation avant de modifier votre mot de passe.\nLes mots de passe plus longs sont préférables ! Envisagez d'utiliser une phrase de passe.\nAssurez-vous également de ne pas perdre votre mot de passe. Il n'y a aucun moyen de récupérer vos données si vous l'oubliez.\nToute modification de votre paramètre de mot de passe conservera vos données intactes.\n",
+      "title": "À lire avant de modifier votre mot de passe"
+    },
+    "backupReminderDeletePassword": {
+      "text": "La suppression de votre mot de passe signifie que vos données ne seront plus chiffrées.\nPar sécurité, veuillez sauvegarder vos données à l'aide de la fonction d'exportation avant de supprimer votre mot de passe.\nToute modification de votre paramètre de mot de passe conservera vos données intactes et redémarrera l'application.\n",
+      "title": "À lire avant de supprimer votre mot de passe"
+    },
+    "buttons": {
+      "create": "Définir un mot de passe",
+      "delete": "Supprimer le mot de passe",
+      "save": "Enregistrer le mot de passe",
+      "update": "Changer le mot de passe"
+    },
+    "changePassword": {
+      "passwordsDontMatch": "Le mot de passe et la confirmation ne correspondent pas",
+      "placeholder": "Veuillez entrer un nouveau mot de passe",
+      "placeholderConfirmation": "Veuillez confirmer votre mot de passe"
+    },
+    "createPassword": {
+      "textPasswordNotSet": "Chiffrez la base de données de l'application avec un mot de passe. Vous devrez entrer ce mot de passe à chaque lancement de l'application.",
+      "textPasswordSet": "La protection par mot de passe et le chiffrement de la base de données sont actuellement activés",
+      "title": "Mot de passe de l'application"
+    },
+    "deleteDataDialog": {
+      "confirm": "Oui, je suis sûr·e",
+      "text": "Voulez-vous vraiment supprimer définitivement toutes vos données ?",
+      "title": "Êtes-vous sûr·e ?"
+    },
+    "forgotPasswordDialog": {
+      "cancel": "Annuler",
+      "confirm": "Oui, supprimer toutes mes données",
+      "text": "Si vous avez oublié votre mot de passe, nous ne pouvons malheureusement rien faire pour récupérer vos données, car elles sont chiffrées avec un mot de passe que vous seul·e connaissez. Vous pouvez cependant supprimer toutes vos données chiffrées et recommencer à zéro. Une fois les données effacées, vous pourrez définir un nouveau mot de passe dans les paramètres si vous le souhaitez.",
+      "title": "Mot de passe oublié ?"
+    },
+    "incorrectPasswordDialog": {
+      "text": "Ce mot de passe est incorrect.",
+      "title": "Mot de passe incorrect",
+      "tryAgain": "Réessayer"
+    },
+    "unlockApp": {
+      "forgotPassword": "Mot de passe oublié ?",
+      "placeholder": "Entrez votre mot de passe ici",
+      "title": "Déverrouiller l'application"
+    }
+  },
+  "shared": {
+    "cancel": "Annuler",
+    "confirmToProceed": "Confirmer pour continuer",
+    "date": "Date",
+    "day_one": "{{count}} jour",
+    "day_other": "{{count}} jours",
+    "error": "Erreur",
+    "ok": "OK",
+    "tryAgain": "Réessayer"
+  },
+  "sideMenu": {
+    "about": {
+      "credits": {
+        "madeBy": "Réalisé par :",
+        "text": "Nous aimons l'équipe drip. Un grand merci et plein d'amour <3 à tou·tes nos contribueurs·euses. Merci à Paula Härtel pour les icônes de suivi des symptômes. Toutes les autres icônes proviennent de :",
+        "title": "Crédits"
+      },
+      "donate": {
+        "button": "Faire un don ici",
+        "text": "Les membres de l'équipe drip développent cette application de manière bénévole. Nous sommes toujours reconnaissant·es de votre soutien. Cela peut passer par une contribution au code, des retours, des suggestions d'améliorations ou de fonctionnalités, des tests ou des dons. Cela nous aide et nous motive à maintenir cette application et à développer de nouvelles fonctionnalités. Merci pour votre soutien !",
+        "title": "Nous soutenir"
+      },
+      "intro": {
+        "contact": "\nSi votre problème n'est pas répertorié, n'hésitez pas à nous contacter par e-mail. Vous pouvez également contribuer au code source sur GitLab et visiter notre site web.",
+        "faq": "FAQ",
+        "text": "Veuillez noter que vos données sont stockées localement sur votre téléphone et non sur un serveur. Cela signifie que personne d'autre ne peut lire vos données, sauf s'iel a accès à votre téléphone. Nous voulons veiller à ce que vous gardiez le contrôle de vos propres données. Si vous prévoyez de changer ou de réinitialiser votre téléphone, n'oubliez pas d'exporter vos données auparavant. Vous pourrez ensuite réinstaller l'application et importer vos données.\n\nSi vous rencontrez des problèmes, veuillez consulter notre page de Foire Aux Questions (FAQ)."
+      },
+      "philosophy": {
+        "text": "drip prédit vos règles et vous aide à appliquer la méthode symptothermique pour l'observation de la fertilité. Mais rappelez-vous que cette application est conçue par des humains, et que les humains font des erreurs. Gardez toujours un esprit critique : « Est-ce que cela a du sens ? ». N'oubliez pas que vous n'avez pas besoin d'une application pour comprendre votre cycle ! Cependant, drip souhaite vous soutenir et rendre le suivi des règles plus facile, plus transparent et plus sûr.",
+        "title": "Gardez un esprit critique"
+      },
+      "title": "À propos",
+      "version": {
+        "title": "Version"
+      }
+    },
+    "info": {
+      "title": "info"
+    },
+    "license": {
+      "text": "Copyright (C) {{currentYear}} Heart of Code e.V.\n\nCe programme est distribué dans l'espoir qu'il sera utile, mais SANS AUCUNE GARANTIE ; sans même la garantie implicite de COMMERCIALISATION ou d'ADÉQUATION À UN USAGE PARTICULIER. Consultez la Licence Publique Générale GNU pour plus de détails :",
+      "title": "drip. une application de suivi de cycle open-source"
+    },
+    "menuItems": {
+      "about": "À propos",
+      "license": "Licence",
+      "privacyPolicy": "Politique de confidentialité",
+      "settings": "Paramètres"
+    },
+    "privacyPolicy": {
+      "title": "Politique de confidentialité",
+      "information": {
+        "text": "Cette politique de confidentialité s'applique à l'application « drip period & cycle tracker » (drip), développée et maintenue par l'équipe drip, un projet de Heart of Code e.V., une association enregistrée basée à Mariannenplatz 2a, 10997 Berlin, Allemagne.",
+        "title": "Informations sur l'application et l'équipe de développement"
+      },
+      "intro": {
+        "text": "Cette politique de confidentialité explique comment l'application iOS et Android « drip period & cycle tracker » utilise et protège les données personnelles que vous génerez et stockez dans l'application.",
+        "title": "Introduction"
+      },
+      "dataUse": {
+        "text": "drip respecte et protège votre vie privée. Nous ne collectons, ne conservons ni ne partageons aucune donnée d'utilisation ou information personnelle. Il n'y a pas de publicité, pas de logiciel espion et pas de traçage. Toutes vos données de santé menstruelle sont uniquement stockées sur votre appareil, sous votre contrôle.\n\nCela comprend :\n• les paramètres\n• les données de suivi du cycle menstruel\n\nCes données sont utilisées pour afficher des statistiques et appliquer les règles de fertilité. Aucune autre application ne peut accéder à ces données.\n\nSi vous souhaitez supprimer toutes vos données d'application, vous pouvez le faire en allant dans Paramètres > Données > Supprimer les données de l'application. Vous pouvez aussi le faire en désinstallant l'application. Veuillez noter que même si drip sauvegarde uniquement vos données localement, selon les paramètres de votre appareil, une sauvegarde automatique sur le cloud peut avoir lieu. Nous vous recommandons de vérifier vos paramètres généraux pour éviter cela.",
+        "title": "Utilisation des données"
+      },
+      "permissions": {
+        "text": "Pour utiliser les rappels dans drip, vous devez autoriser les notifications push. Si vous ne souhaitez pas utiliser cette fonctionnalité, il vous suffit de ne pas autoriser les notifications pour l'application.",
+        "title": "Autorisations"
+      },
+      "transparency": {
+        "text": "Vous pouvez consulter le code source de drip. pour vérifier que les informations fournies sont correctes. Le code source est comme une recette de cuisine : il vous indique la quantité et le type d'ingrédients dont vous avez besoin et comment les préparer pour cuisiner un délicieux repas ou programmer une super application.\n\nBuon appetito !",
+        "title": "Transparence"
+      },
+      "lastUpdated": {
+        "title": "",
+        "text": "Cette politique a été mise à jour pour la dernière fois le 26 août 2026"
+      }
+    },
+    "settings": {
+      "customization": {
+        "fertilityPhases": {
+          "description": "Si vous saisissez des données de saignements menstruels, de température et de glaire cervicale ou de col selon la méthode symptothermique, drip calculera les phases du cycle à partir des données fournies.",
+          "disabledModal": {
+            "description": "Pour utiliser le calcul des phases de fertilité, veuillez d'abord activer ci-dessus le suivi de la température ainsi que le suivi de la glaire cervicale ou du col de l'utérus.",
+            "title": "Désactivé"
+          },
+          "off": "Si vous activez cette option, drip affichera les informations relatives à la fertilité.",
+          "on": "Si vous désactivez cette option, drip n'affichera pas d'informations relatives à la fertilité.",
+          "title": "Calcul des phases de fertilité"
+        },
+        "infertileDaysInfo": {
+          "note": "drip applique la méthode symptothermique pour calculer les jours infertiles au début du cycle (voir <0>{{urlText}}</0> pour plus d'infos). Cependant, drip n'applique pas actuellement la règle dite des 20 jours, qui détermine les jours infertiles au début du cycle à partir de la durée des cycles passés en l'absence d'informations symptothermiques antérieures.",
+          "title": "Jours infertiles au début du cycle"
+        },
+        "periodPrediction": {
+          "off": "Aucune prédiction de cycle menstruel n'est affichée. Si cette option est activée, le calendrier et l'écran d'accueil afficheront les prédictions de règles.",
+          "on": "drip prédit les jours de début des 3 prochains saignements menstruels sur la base de statistiques si vous avez préalablement suivi au moins 3 cycles complets.",
+          "title": "Prédictions de règles"
+        },
+        "secondarySymptom": {
+          "alert": {
+            "textFertilityTrackingDisabled": "Pour définir un symptôme secondaire, veuillez d'abord activer ci-dessus la catégorie de suivi de la glaire cervicale ou du col, ainsi que la température et le calcul des phases de fertilité.",
+            "textMissingSecondarySymptoms": "Pour changer de symptôme secondaire, la glaire cervicale et le col doivent tous deux être activés ci-dessus.",
+            "title": "Désactivé"
+          },
+          "text": "Veuillez choisir votre symptôme secondaire préféré pour la détection de la fertilité selon la méthode symptothermique :",
+          "title": "Symptôme secondaire"
+        },
+        "temperatureScale": {
+          "description": "Modifier les valeurs minimale et maximale pour le graphique de température.",
+          "disabled": {
+            "description": "Pour utiliser l'échelle de température, veuillez d'abord activer le suivi de la température ci-dessus.",
+            "title": "Désactivé"
+          },
+          "saveError": "Impossible d'enregistrer les paramètres de l'échelle de température",
+          "title": "Échelle de température"
+        },
+        "title": "Personnalisation",
+        "titleSymptoThermalMethod": "Paramètres de la méthode symptothermique",
+        "trackingCategories": {
+          "title": "Catégories de suivi"
+        }
+      },
+      "data": {
+        "delete": {
+          "dialog": {
+            "cancel": "Annuler",
+            "confirm": "Supprimer définitivement les données",
+            "message": "Veuillez noter que la suppression des données de l'application est définitive et irréversible. Nous vous recommandons d'exporter vos données existantes avant de les supprimer.",
+            "title": "Voulez-vous supprimer les données de l'application de ce téléphone ?"
+          },
+          "error": {
+            "delete": "Impossible de supprimer les données",
+            "noData": "Il n'y a aucune donnée à supprimer"
+          },
+          "subTitle": "Supprimer les données de l'application de ce téléphone",
+          "success": {
+            "message": "Données de l'application supprimées avec succès"
+          },
+          "title": "Supprimer les données de l'application"
+        },
+        "export": {
+          "button": "Exporter les données",
+          "error": {
+            "conversionFailed": "Impossible de convertir les données en CSV",
+            "noData": "Il n'y a aucune donnée à exporter",
+            "sharingFailed": "Un problème est survenu lors du partage du fichier d'exportation"
+          },
+          "text": "Exporter les données au format CSV pour sauvegarde ou autre usage",
+          "title": "Export de mes données drip"
+        },
+        "import": {
+          "button": "Importer les données",
+          "dialog": {
+            "cancel": "Annuler",
+            "delete": "Importer et supprimer les existantes",
+            "message": "Deux options sont possibles pour l'importation :\n\n1. Conserver les jours de cycle existants et remplacer uniquement ceux du fichier d'importation.\n\n2. Supprimer tous les jours de cycle existants et importer les jours du fichier",
+            "replace": "Importer et remplacer",
+            "title": "Conserver les données existantes ?"
+          },
+          "error": {
+            "couldNotOpenFile": "Impossible d'ouvrir le fichier",
+            "futureEdit": "Les dates futures ne peuvent contenir qu'une note, aucun autre symptôme",
+            "incorrectColumns": "Les titres de colonnes CSV attendus étaient {{incorrectColumns}}",
+            "noDataImported": "{{message}}\n\nAucune donnée n'a été importée ou modifiée"
+          },
+          "segmentExplainer": "Importer les données au format CSV",
+          "success": {
+            "message": "Données importées avec succès",
+            "title": "Succès"
+          }
+        }
+      },
+      "language": {
+        "languages": {
+          "de-DE": "Allemand",
+          "en-US": "Anglais",
+          "fr-FR": "Français"
+        },
+        "restartReminder": "Veuillez redémarrer l'application après avoir changé la langue pour vous assurer que toutes les modifications sont bien prises en compte.",
+        "title": "Langue"
+      },
+      "menuItem": {
+        "customization": {
+          "name": "Personnalisation",
+          "text": "Définissez la manière dont vous souhaitez utiliser drip"
+        },
+        "dataManagement": {
+          "name": "Données",
+          "text": "Importez, exportez ou supprimez vos données"
+        },
+        "info": {
+          "name": "Info",
+          "text": "En savoir plus sur le fonctionnement de drip"
+        },
+        "language": {
+          "name": "Langue",
+          "text": "Changer la langue de l'application"
+        },
+        "password": {
+          "name": "Mot de passe",
+          "text": "Définissez, modifiez ou supprimez votre mot de passe"
+        },
+        "reminders": {
+          "name": "Rappels",
+          "text": "Activer/désactiver les rappels"
+        }
+      },
+      "reminders": {
+        "periodReminder": {
+          "alert": {
+            "text": "Pour utiliser le rappel de règles, veuillez d'abord activer les prédictions de règles dans les paramètres de personnalisation.",
+            "title": "Prédictions de règles désactivées"
+          },
+          "notification": "Vos prochaines règles devraient commencer dans {{advanceNoticeDays}} à {{daysToEndOfPrediction}} jours.",
+          "reminderText": "Rappel défini pour $t(shared.day) avant le début probable de vos prochaines règles.",
+          "reminderTextDisabled": "Définir un rappel avant le début probable de vos prochaines règles.",
+          "title": "Rappel des prochaines règles"
+        },
+        "temperatureReminder": {
+          "alert": {
+            "text": "Pour utiliser le rappel de température, veuillez d'abord activer la catégorie de suivi de la température dans les paramètres de personnalisation.",
+            "title": "Température désactivée"
+          },
+          "noTimeSet": "Définir une heure pour le rappel quotidien de prise de température",
+          "notification": "Notez votre température matinale",
+          "timeSet": "Rappel quotidien défini pour {{time}}",
+          "title": "Rappel de température"
+        },
+        "pillReminder": {
+          "noTimeSet": "Définir une heure pour le rappel quotidien de prise de pilule",
+          "notification": "C'est l'heure de prendre votre pilule",
+          "timeSet": "Rappel quotidien défini pour {{time}}",
+          "title": "Rappel de pilule"
+        },
+        "mucusReminder": {
+          "alert": {
+            "text": "Pour utiliser le rappel de glaire cervicale, veuillez d'abord activer la catégorie de suivi de la glaire cervicale dans les paramètres de personnalisation.",
+            "title": "Glaire cervicale désactivée"
+          },
+          "noTimeSet": "Définir des rappels pour observer la glaire cervicale (1 à 3 fois par jour)",
+          "timeSet_one": "1 rappel quotidien défini à {{time}}",
+          "timeSet_other": "{{count}} rappels quotidiens définis à {{times}}",
+          "notification": "Observez votre glaire cervicale",
+          "frequency": "Rappels par jour",
+          "reminderTime": "Rappel {{number}}",
+          "title": "Rappel de glaire cervicale"
+        }
+      },
+      "title": "Paramètres"
+    }
+  },
+  "stats": {
+    "details": {
+      "bleedingDays": "Saignements",
+      "cycleLength": "Durée du cycle",
+      "cycleStart": "Début du cycle"
+    },
+    "footnote": "Basé sur l'écart-type de la durée de tous vos cycles suivis, drip calcule une plage pour le jour de début des 3 prochains cycles. La plage est de 3 jours si votre écart-type est inférieur à 1,5 et de 5 jours si la valeur est supérieure à 1,5.\n\nL'écart-type vous indique à quel point la durée de vos cycles varie. 0 signifie que tous vos cycles font exactement la même durée et plus la valeur est élevée, plus la durée des cycles varie.",
+    "intro": "Statistiques de base sur la durée de vos cycles.",
+    "noData": "Au moins un cycle complet est nécessaire pour afficher les statistiques.",
+    "overview": {
+      "average": "Cycle moyen",
+      "completedCycles": "cycles\ncomplets",
+      "days": "jours",
+      "max": "Plus long",
+      "min": "Plus court",
+      "standardDeviation": "Écart\ntype"
+    },
+    "showStats": "Afficher les détails des règles"
+  },
+  "symptoms": {
+    "bleeding": "saignements",
+    "cervix": "col de l'utérus",
+    "desire": "désir",
+    "mood": "humeur",
+    "mucus": "glaire cervicale",
+    "note": "note",
+    "pain": "douleur",
+    "sex": "sexualité",
+    "temperature": "température"
+  }
+}

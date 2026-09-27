@@ -8,8 +8,10 @@ import AppText from '../common/app-text'
 import cycleModule from '../../lib/cycle'
 import { getOrdinalSuffix } from '../helpers/home'
 import { Typography, Sizes } from '../../styles'
+import { useTranslation } from 'react-i18next'
 
 const CycleDayLabel = ({ height, date }) => {
+  const { i18n } = useTranslation()
   const cycleDayNumber = cycleModule().getCycleDayNumber(date)
   const cycleDayLabel = cycleDayNumber ? cycleDayNumber : ' '
 
@@ -35,7 +37,7 @@ const CycleDayLabel = ({ height, date }) => {
         )}
         {!isFirstDayOfMonth && (
           <AppText style={styles.textLight}>
-            {getOrdinalSuffix(dayOfMonth)}
+            {getOrdinalSuffix(dayOfMonth, i18n.language)}
           </AppText>
         )}
       </View>

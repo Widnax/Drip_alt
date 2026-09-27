@@ -74,7 +74,7 @@ const styles = StyleSheet.create({
   },
   buttonSmall: {
     borderRadius: moderateScale(20),
-    paddingHorizontal: scale(20),
+    paddingHorizontal: scale(12),
     paddingVertical: verticalScale(8),
   },
   buttonLarge: {

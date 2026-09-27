@@ -185,7 +185,7 @@
           "chartNfp": "On the chart, you can track fertility signs. When both a valid temperature shift and a cervical mucus or cervix shift have been detected, an orange line will be displayed on the chart. This indicates the end of the peri-ovulatory and the beginning of the post-ovulatory phase.",
           "cycleRelation": "It may be influenced by or have an impact on your menstrual cycles and its hormonal changes.",
           "excludeExplainer": "You can exclude these values, so they won't be taken into account for any fertility calculation.",
-          "nfpThinkForYourselfReminder": "When - on a daily/regular basis - you track:\n1. your basal body temperature,\n2. your cervical mucus OR your cervix,\n3. and menstrual bleeding,\nthe app helps you identify in which phase of the menstrual cycle you are.\n\ndrip makes period predictions for you and helps you apply the sympto-thermal method for fertility awareness. But please remember that this app is made by humans, and humans make mistakes. Always think for yourself: \"Does this make sense?\" Remember, you don't need an app to understand your cycle! However, drip wants to support you and make period tracking easier, more transparent and secure.\n\nPlease find more info on the sympto-thermal method in <0>{{urlText}}</0>.",
+          "nfpThinkForYourselfReminder": "When - on a daily/regular basis - you track:\n1. your basal body temperature,\n2. your cervical mucus OR your cervix,\n3. and menstrual bleeding,\nthe app helps you identify in which phase of the menstrual cycle you are.\n\ndrip makes period predictions for you and helps you apply the sympto-thermal method for fertility awareness. But please remember that this app is made by humans, and humans make mistakes. Always think for yourself: \"Does this make sense?\". Remember, you don't need an app to understand your cycle! However, drip wants to support you and make period tracking easier, more transparent and secure.\n\nPlease find more info on the sympto-thermal method in <0>{{urlText}}</0>.",
           "noNfpSymptom": "The app allows you to track this symptom for your information, it is not taken into account for any calculation. On the chart you can check how often you track this symptom.\n\nIf you are curious to learn more about the sympto-thermal method that is used for fertility tracking within the app, you can visit <0>{{urlText}}</0>."
         },
         "symptoms": {
@@ -256,6 +256,12 @@
     },
     "temperature": {
       "channelName": "Temperature reminder"
+    },
+    "pill": {
+      "channelName": "Pill reminder"
+    },
+    "mucus": {
+      "channelName": "Cervical mucus reminder"
     }
   },
   "password": {
@@ -338,7 +344,7 @@
         "text": "Please note that your data is stored locally on your phone and not on a server. This means your data cannot be read by anyone else unless they have access to your phone. We want to ensure that you stay in control of your own data. If you are planning to switch or reset your phone, please remember to export your data before doing so. You can reinstall the app afterwards and import your data.\n\nIf you encounter any issues, please take a look at our Frequently Asked Questions page."
       },
       "philosophy": {
-        "text": "drip makes period predictions for you and helps you apply the sympto-thermal method for fertility awareness. But please remember that this app is made by humans, and humans make mistakes. Always think for yourself: \"Does this make sense?\" Remember, you don't need an app to understand your cycle! However, drip wants to support you and make period tracking easier, more transparent and secure.",
+        "text": "drip makes period predictions for you and helps you apply the sympto-thermal method for fertility awareness. But please remember that this app is made by humans, and humans make mistakes. Always think for yourself: \"Does this make sense?\". Remember, you don't need an app to understand your cycle! However, drip wants to support you and make period tracking easier, more transparent and secure.",
         "title": "Remember to think for yourself"
       },
       "title": "About",
@@ -484,8 +490,10 @@
       "language": {
         "languages": {
           "de-DE": "German",
-          "en-US": "English"
+          "en-US": "English",
+          "fr-FR": "French"
         },
+        "restartReminder": "Please restart the app after changing the language to make sure all changes take effect properly.",
         "title": "Language"
       },
       "menuItem": {
@@ -534,6 +542,25 @@
           "notification": "Record your morning temperature",
           "timeSet": "Daily reminder set for {{time}}",
           "title": "Temperature reminder"
+        },
+        "pillReminder": {
+          "noTimeSet": "Set a time for a daily reminder to take your pill",
+          "notification": "Time to take your pill",
+          "timeSet": "Daily reminder set for {{time}}",
+          "title": "Pill reminder"
+        },
+        "mucusReminder": {
+          "alert": {
+            "text": "To use the cervical mucus reminder please first enable the cervical mucus tracking category in the customization settings.",
+            "title": "Cervical mucus turned off"
+          },
+          "noTimeSet": "Set reminders to check your cervical mucus (1-3 times a day)",
+          "timeSet_one": "1 daily reminder set at {{time}}",
+          "timeSet_other": "{{count}} daily reminders set at {{times}}",
+          "notification": "Check your cervical mucus",
+          "frequency": "Reminders per day",
+          "reminderTime": "Reminder {{number}}",
+          "title": "Cervical mucus reminder"
         }
       },
       "title": "Settings"

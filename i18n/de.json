@@ -1,1 +1,598 @@
-{}
+{
+  "bottomMenu": {
+    "calendar": "Kalender",
+    "chart": "Diagramm",
+    "stats": "Statistik"
+  },
+  "chart": {
+    "noData": {
+      "buttonText": "Jetzt Daten eingeben",
+      "description": "Du hast noch keine Daten eingegeben."
+    },
+    "noTemperature": {
+      "description": "Du hast noch keine Temperaturdaten eingegeben."
+    },
+    "tutorial": "Du kannst im Diagramm wischen, um weitere Datumswerte anzuzeigen."
+  },
+  "cycleDay": {
+    "bleeding": {
+      "exclude": "Du kannst diesen Wert ausschließen, wenn es keine Menstruationsblutung ist",
+      "heaviness": {
+        "description": "Wie stark ist die Blutung?",
+        "symptoms": {
+          "heavy": "stark",
+          "light": "leicht",
+          "medium": "mittel",
+          "spotting": "Schmierblutung"
+        },
+        "title": "Stärke"
+      }
+    },
+    "bleedingPrediction": {
+      "day_one": "Deine Periode beginnt voraussichtlich heute oder morgen.",
+      "day_other": "Deine Periode beginnt voraussichtlich heute oder in den nächsten {{count}} Tagen.",
+      "day_zero": "Deine Periode beginnt voraussichtlich heute.",
+      "future": "Deine nächste Periode beginnt voraussichtlich in {{start}} bis {{end}} Tagen.",
+      "past": "Basierend auf deinen Daten sollte deine Periode zwischen dem {{start}} und {{end}} beginnen."
+    },
+    "cervix": {
+      "exclude": "Du kannst diesen Wert ausschließen, wenn du ihn nicht für die Fruchtbarkeitsbestimmung nutzen möchtest.",
+      "firmness": {
+        "description": "Wenn er hart ist, fühlt er sich etwa wie deine Nasenspitze an",
+        "symptoms": {
+          "hard": "hart",
+          "soft": "weich"
+        },
+        "title": "Festigkeit"
+      },
+      "opening": {
+        "description": "Ist dein Muttermund offen oder geschlossen?",
+        "symptoms": {
+          "closed": "geschlossen",
+          "medium": "mittel",
+          "open": "offen"
+        },
+        "title": "Öffnung"
+      },
+      "position": {
+        "description": "Wie hoch in der Vagina steht der Muttermund?",
+        "symptoms": {
+          "high": "hoch",
+          "low": "tief",
+          "medium": "mittel"
+        },
+        "title": "Lage"
+      }
+    },
+    "desire": {
+      "intensity": {
+        "description": "Wie würdest du dein sexuelles Verlangen bewerten?",
+        "symptoms": {
+          "high": "hoch",
+          "low": "niedrig",
+          "medium": "mittel"
+        },
+        "title": "Intensität"
+      }
+    },
+    "fertilityStatus": {
+      "fertile": "fruchtbar",
+      "fertileUntilEvening": "Fruchtbare Phase endet heute Abend",
+      "infertile": "unfruchtbar",
+      "periOvu": "Wir konnten keinen Temperaturanstieg zusammen mit einer Veränderung des Zervikalschleims oder Muttermunds feststellen.",
+      "periOvuUntilEvening": "Wir haben einen Temperaturanstieg ($t(cycleDay.fertilityStatus.temperatureShift, {\"count\": {{rule}} }) Temperaturregel) sowie eine Auswertung des Zervikalschleims/Muttermunds nach der symptothermalen Methode festgestellt. Heute Abend kannst du Unfruchtbarkeit annehmen, aber überprüfe es immer selbst. Vergewissere dich, dass die Daten für dich Sinn ergeben.",
+      "postOvu": "Wir haben einen Temperaturanstieg ($t(cycleDay.fertilityStatus.temperatureShift, {\"count\": {{rule}} }) Temperaturregel) sowie eine Auswertung des Zervikalschleims/Muttermunds nach der symptothermalen Methode festgestellt. Du kannst Unfruchtbarkeit annehmen, aber überprüfe es immer selbst. Vergewissere dich, dass die Daten für dich Sinn ergeben.",
+      "preOvu": "Nach der symptothermalen Methode kannst du zu Beginn deines Zyklus 5 unfruchtbare Tage annehmen, sofern du keine fruchtbaren Zervikalschleim- oder Muttermund-Symptome beobachtest.",
+      "temperatureShift_one": "1. Ausnahmeregel",
+      "temperatureShift_other": "2. Ausnahmeregel",
+      "temperatureShift_zero": "Regulär",
+      "unknown": "Wir können keine Zyklusinformationen anzeigen, da noch keine Periodendaten eingegeben wurden."
+    },
+    "mood": {
+      "feelings": {
+        "description": "Wie hast du dich heute gefühlt?",
+        "symptoms": {
+          "angry": "wütend",
+          "anxious": "ängstlich",
+          "balanced": "ausgeglichen",
+          "energetic": "energetisch",
+          "fatigue": "müde",
+          "fine": "gut",
+          "happy": "glücklich",
+          "other": "sonstiges",
+          "sad": "traurig",
+          "stressed": "gestresst"
+        }
+      }
+    },
+    "mucus": {
+      "exclude": "Du kannst diesen Wert ausschließen, wenn du ihn nicht für die Fruchtbarkeitsbestimmung nutzen möchtest",
+      "feeling": {
+        "description": "Wie fühlt sich dein Scheideneingang an?",
+        "symptoms": {
+          "dry": "trocken",
+          "nothing": "nichts",
+          "slippery": "rutschig",
+          "wet": "nass"
+        },
+        "title": "Empfinden"
+      },
+      "nfp": {
+        "0": "t",
+        "1": "Ø",
+        "2": "f",
+        "3": "S",
+        "4": "S+"
+      },
+      "texture": {
+        "description": "Wenn du deinen Zervikalschleim ansiehst und anfasst, was beschreibt ihn am besten?",
+        "symptoms": {
+          "creamy": "cremig",
+          "eggWhite": "spinnbar/eiweißartig",
+          "nothing": "nichts"
+        },
+        "title": "Beschaffenheit"
+      }
+    },
+    "note": {
+      "description": "Möchtest du etwas für diesen Tag hinzufügen?"
+    },
+    "pain": {
+      "feelings": {
+        "description": "Wie hat sich dein Körper heute angefühlt?",
+        "symptoms": {
+          "backache": "Rückenschmerzen",
+          "cramps": "Krämpfe",
+          "headache": "Kopfschmerzen",
+          "migraine": "Migräne",
+          "nausea": "Übelkeit",
+          "other": "sonstiges",
+          "ovulationPain": "Mittelschmerz",
+          "tenderBreasts": "Brustspannen"
+        }
+      }
+    },
+    "sex": {
+      "activity": {
+        "description": "Warst du heute sexuell aktiv?",
+        "symptoms": {
+          "partner": "mit Partner*in",
+          "solo": "solo"
+        }
+      },
+      "contraceptives": {
+        "description": "Hast du Verhütungsmittel verwendet?",
+        "symptoms": {
+          "condom": "Kondom",
+          "diaphragm": "Diaphragma",
+          "implant": "Implantat",
+          "iud": "Spirale/IUD",
+          "none": "keine",
+          "other": "sonstiges",
+          "patch": "Pflaster",
+          "pill": "Pille",
+          "ring": "Ring"
+        }
+      }
+    },
+    "subTitle": "Zyklustag {{cycleDay}}",
+    "symptomEditModal": {
+      "dataDeleted": "Symptomdaten wurden gelöscht",
+      "dataSaved": "Symptomdaten wurden gespeichert",
+      "enter": "Eingeben",
+      "learnMore": {
+        "generalInfo": {
+          "chartNfp": "Im Diagramm kannst du deine Fruchtbarkeitsanzeichen verfolgen. Wenn sowohl ein gültiger Temperaturanstieg als auch eine Zervikalschleim- oder Muttermundauswertung festgestellt wurden, wird im Diagramm eine orange Linie angezeigt. Dies markiert das Ende der hochfruchtbaren und den Beginn der unfruchtbaren Phase nach dem Eisprung.",
+          "cycleRelation": "Es kann von deinem Menstruationszyklus und hormonellen Veränderungen beeinflusst werden oder Auswirkungen darauf haben.",
+          "excludeExplainer": "Du kannst diese Werte ausschließen, damit sie nicht für die Berechnung der Fruchtbarkeit berücksichtigt werden.",
+          "nfpThinkForYourselfReminder": "Wenn du täglich/regelmäßig folgendes erfasst:\n1. deine Basaltemperatur,\n2. deinen Zervikalschleim ODER deinen Muttermund,\n3. und deine Menstruationsblutung,\nhilft dir die App zu erkennen, in welcher Phase deines Zyklus du dich befindest.\n\ndrip macht Periodenvorhersagen für dich und hilft dir, die symptothermale Methode anzuwenden. Bitte denke aber daran, dass diese App von Menschen entwickelt wurde und Menschen Fehler machen. Hinterfrage Ergebnisse immer selbst: „Macht das Sinn?“. Denke daran, dass du keine App brauchst, um deinen Zyklus zu verstehen! drip möchte dich jedoch unterstützen und das Zyklustracken einfacher, transparenter und sicherer machen.\n\nWeitere Informationen zur symptothermalen Methode findest du unter <0>{{urlText}}</0>.",
+          "noNfpSymptom": "Die App ermöglicht es dir, dieses Symptom zu deiner Information zu erfassen. Es wird bei keiner Berechnung berücksichtigt. Im Diagramm kannst du sehen, wie oft du dieses Symptom erfasst hast.\n\nWenn du mehr über die symptothermale Methode erfahren möchtest, besuche <0>{{urlText}}</0>."
+        },
+        "symptoms": {
+          "bleeding": {
+            "description": "Das Erfassen der Menstruationsblutung ermöglicht es dir, den Beginn und das Ende eines Zyklus zu kennen.\nNach dem Erfassen von mindestens 3 Zyklen gibt dir drip einen Überblick über:\n · deine durchschnittliche Zykluslänge (unter „Statistik“)\n· ob deine Zykluslänge stark schwankte (unter „Statistik“ und bei den Periodenvorhersagen)\n· die Vorhersage deiner nächsten 3 Zyklen mit einer Spanne von 3 bis 5 Tagen (auf dem Startbildschirm und im „Kalender“), sofern diese Funktion in den Einstellungen aktiviert ist.\n\nDie App ermöglicht es dir, verschiedene Blutungsstärken zu erfassen. Im Diagramm und Kalender werden Blutungen in verschiedenen Rot-Schattierungen dargestellt. Je dunkler, desto stärkst ist die Blutung. Jeder nicht ausgeschlossene Blutungswert wird für die Fruchtbarkeitsberechnung und Periodenvorhersage berücksichtigt.\n\nDas Ausschließen von Blutungswerten dient dazu, Blutungen zu erfassen, die nicht den Beginn eines neuen Zyklus markieren, z. B. Zwischenblutungen beim Eisprung oder durch eine Fehlgeburt."
+          },
+          "cervix": {
+            "description": "Der Muttermund befindet sich im Inneren des Körpers am Ende der Vagina, zwischen Vagina und Gebärmutter.\n\nDas Erfassen, wie offen/geschlossen und wie fest/weich sich der Muttermund anfühlt, kann helfen zu bestimmen, in welcher Zyklusphase du dich befindest.\n\nStandardmäßig ist der Zervikalschleim das zweite Symptom für die symptothermale Methode, aber du kannst es in den Einstellungen unter „Anpassung“ auf Muttermund umstellen.\n\n· Wie erkennt man einen fruchtbaren Muttermund?\nEin fruchtbarer Muttermund ist offen und fühlt sich weich an wie dein Ohrläppchen. Im Gegensatz dazu fühlt sich ein unfruchtbarer Muttermund geschlossen und hart an wie deine Nasenspitze. Wenn sich der Muttermund anders als geschlossen und hart anfühlt, wertet drip dies als Zeichen für Fruchtbarkeit. Im Diagramm ist ein fruchtbarer Muttermund dunkelgelb und ein unfruchtbarer hellgelb dargestellt.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.chartNfp)\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.excludeExplainer)"
+          },
+          "desire": {
+            "description": "Die App ermöglicht es dir, dein sexuelles Verlangen unabhängig von sexueller Aktivität zu erfassen.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.cycleRelation)"
+          },
+          "mood": {
+            "description": "Die App ermöglicht es dir, deine Stimmung zu erfassen.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.cycleRelation)"
+          },
+          "mucus": {
+            "description": "Das Beobachten und Erfassen des Zervikalschleims hilft zu bestimmen, in welcher Phase des Menstruationszyklus du dich befindest.\n\nStandardmäßig nutzt die App Zervikalschleim als zweites Symptom. Du kannst dies in den Anpassungseinstellungen ändern.\n\n· Wie erkennt man fruchtbaren Zervikalschleim?\nDas tägliche Erfassen von Empfinden und Beschaffenheit deines Zervikalschleims hilft dir, Qualitätsveränderungen zu erkennen. Die eingegebenen Werte werden von drip nach der symptothermalen Methode in eine von fünf Kategorien eingeteilt.\n\nVon der geringsten bis zur besten Qualität:\n· t = (trockenes Empfinden + keine Beschaffenheit),\n· ∅ = (kein Empfinden + keine Beschaffenheit),\n· f = (feuchtes Empfinden + keine Beschaffenheit),\n· S = (kein ODER feuchtes Empfinden + cremige Beschaffenheit),\n· S+ = (beliebiges Empfinden + spinnbare Beschaffenheit) ODER (rutschiges Empfinden + beliebige Beschaffenheit).\n\nIm Diagramm wird Zervikalschleim blau dargestellt: Je dunkler das Blau, desto fruchtbarer ist die Qualität.\n\nBitte beachte, dass drip noch keine Klammerwerte unterstützt.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.chartNfp)\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.excludeExplainer)"
+          },
+          "note": {
+            "description": "Notizen ermöglichen es dir, beliebige Zusatzinformationen zu speichern. Es ist die einzige Kategorie, in der Informationen für ein zukünftiges Datum gespeichert werden können, z. B. als Erinnerung an einen Termin."
+          },
+          "pain": {
+            "description": "Die App ermöglicht es dir, verschiedene Arten von Schmerzen zu erfassen.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.cycleRelation)"
+          },
+          "sex": {
+            "description": "Die App ermöglicht es dir, Sex unabhängig von sexuellem Verlangen zu erfassen. Du kannst zwischen Masturbation und Sex mit Partner*in unterscheiden. Hier kannst du auch deine Verhütungsmethode(n) erfassen. Im Diagramm wird nur sexuelle Aktivität angezeigt: Helllila für Solosex und Dunkellila für Sex mit Partner*in."
+          },
+          "temperature": {
+            "description": "Ein wichtiges Körperzeichen zur Bestimmung deines Fruchtbarkeitsstatus ist deine Basaltemperatur. Die Körpertemperatur verändert sich im Laufe des Zyklus und steigt nach dem Eisprung an.\n\nStandardmäßig ist Zervikalschleim das zweite Symptom, du kannst aber unter „Einstellungen“ -> „Anpassung“ zu Muttermund wechseln.\n\n· Was ist die Basaltemperatur?\nEs ist deine Temperatur nach mindestens 6 Stunden Ruhezeit, meist morgens direkt nach dem Aufwachen vor dem Aufstehen.\n\n· Welches Thermometer sollte verwendet werden?\nDas Thermometer muss 2 Nachkommastellen anzeigen.\n\n· Wie wird gemessen?\nDu kannst rektal, vaginal oder oral messen. Rektal oder vaginal mindestens 3 Minuten, oral mindestens 5 Minuten. Wähle eine Messweise und bleibe dabei.\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.chartNfp)\n\n$t(cycleDay.symptomEditModal.learnMore.generalInfo.excludeExplainer)"
+          }
+        },
+        "title": "Mehr erfahren"
+      },
+      "remove": "Entfernen",
+      "save": "Speichern"
+    },
+    "temperature": {
+      "description": "Miss deine Temperatur direkt nach dem Aufwachen, bevor du aufstehst",
+      "exclude": "Du kannst diesen Wert ausschließen, wenn du ihn nicht für die Fruchtbarkeitsbestimmung nutzen möchtest",
+      "note": "Gab es Störfaktoren wie schlechten Schlaf oder Alkoholkonsum?",
+      "time": "Uhrzeit",
+      "warning": {
+        "outOfChartRange": "Dieser Temperaturwert ist zu hoch oder zu niedrig für das Diagramm.",
+        "outOfUserDefinedRange": "Dieser Temperaturwert liegt außerhalb des gewählten Bereichs. Du kannst den Bereich in den Einstellungen anpassen."
+      }
+    },
+    "today": "Heute"
+  },
+  "labels": {
+    "bleedingPrediction": {
+      "noPrediction": "Sobald du 3 Menstruationszyklen erfasst hast, erstellt drip Vorhersagen für die nächsten Zyklen."
+    },
+    "home": {
+      "addDataForToday": "Daten für heute hinzufügen",
+      "cycleDay": " Zyklustag",
+      "cyclePhase": " Zyklusphase - "
+    }
+  },
+  "links": {
+    "donate": "Hier spenden",
+    "email": "E-Mail",
+    "website": "Webseite",
+    "wiki": "Unser Wiki"
+  },
+  "notifications": {
+    "period": {
+      "channelName": "Periodenerinnerung"
+    },
+    "temperature": {
+      "channelName": "Temperaturerinnerung"
+    },
+    "pill": {
+      "channelName": "Pillenerinnerung"
+    },
+    "mucus": {
+      "channelName": "Zervikalschleim-Erinnerung"
+    }
+  },
+  "password": {
+    "backupReminder": {
+      "android": "Nach der Passwortänderung startet die App automatisch neu.",
+      "ios": "Nach der Passwortänderung schließt sich die App automatisch. Bitte öffne sie manuell neu."
+    },
+    "backupReminderChangePassword": {
+      "text": "Zur Sicherheit sichere bitte deine Daten über die Exportfunktion, bevor du dein Passwort änderst.\nLängere Passwörter sind besser! Verwende am besten eine Passphrase.\nBitte stelle sicher, dass du dein Passwort nicht verlierst. Es gibt keine Möglichkeit, deine Daten wiederherzustellen.\n",
+      "title": "Bitte vor der Passwortänderung lesen"
+    },
+    "backupReminderDeletePassword": {
+      "text": "Das Löschen deines Passworts bedeutet, dass deine Daten nicht mehr verschlüsselt sind.\nSichere deine Daten zur Sicherheit per Export, bevor du das Passwort löschst.\n",
+      "title": "Bitte vor dem Löschen des Passworts lesen"
+    },
+    "buttons": {
+      "create": "Passwort festlegen",
+      "delete": "Passwort löschen",
+      "save": "Passwort speichern",
+      "update": "Passwort ändern"
+    },
+    "changePassword": {
+      "passwordsDontMatch": "Passwörter stimmen nicht überein",
+      "placeholder": "Bitte neues Passwort eingeben",
+      "placeholderConfirmation": "Bitte Passwort bestätigen"
+    },
+    "createPassword": {
+      "textPasswordNotSet": "Verschlüssele die App-Datenbank mit einem Passwort. Du musst das Passwort bei jedem App-Start eingeben.",
+      "textPasswordSet": "Passwortschutz und Datenbankverschlüsselung sind derzeit aktiviert",
+      "title": "App-Passwort"
+    },
+    "deleteDataDialog": {
+      "confirm": "Ja, ich bin sicher",
+      "text": "Bist du sicher, dass du alle deine Daten dauerhaft löschen möchtest?",
+      "title": "Bist du sicher?"
+    },
+    "forgotPasswordDialog": {
+      "cancel": "Abbrechen",
+      "confirm": "Ja, alle meine Daten löschen",
+      "text": "Wenn du dein Passwort vergessen hast, können wir deine Daten leider nicht wiederherstellen, da sie verschlüsselt sind. Du kannst jedoch alle Daten löschen und neu anfangen.",
+      "title": "Passwort vergessen?"
+    },
+    "incorrectPasswordDialog": {
+      "text": "Das Passwort ist falsch.",
+      "title": "Passwort falsch",
+      "tryAgain": "Erneut versuchen"
+    },
+    "unlockApp": {
+      "forgotPassword": "Passwort vergessen?",
+      "placeholder": "Passwort hier eingeben",
+      "title": "App entsperren"
+    }
+  },
+  "shared": {
+    "cancel": "Abbrechen",
+    "confirmToProceed": "Bestätigen um fortzufahren",
+    "date": "Datum",
+    "day_one": "{{count}} Tag",
+    "day_other": "{{count}} Tage",
+    "error": "Fehler",
+    "ok": "OK",
+    "tryAgain": "Erneut versuchen"
+  },
+  "sideMenu": {
+    "about": {
+      "credits": {
+        "madeBy": "Erstellt von:",
+        "text": "Wir lieben das drip-Team. Vielen Dank und ganz viel <3 an alle Mitwirkenden. Danke an Paula Härtel für die Symptom-Icons. Alle anderen Icons von:",
+        "title": "Credits"
+      },
+      "donate": {
+        "button": "Hier spenden",
+        "text": "Das drip-Team entwickelt diese App ehrenamtlich. Wir freuen uns immer über Unterstützung – sei es durch Code-Beiträge, Feedback, Spenden oder Testen.",
+        "title": "Unterstütze uns"
+      },
+      "intro": {
+        "contact": "\nWenn dein Anliegen nicht aufgeführt ist, kontaktiere uns gerne per E-Mail.",
+        "faq": "FAQ",
+        "text": "Deine Daten werden lokal auf deinem Telefon gespeichert und nicht auf einem Server. Das bedeutet, dass niemand sonst deine Daten lesen kann."
+      },
+      "philosophy": {
+        "text": "drip macht Periodenvorhersagen und hilft dir bei der Anwendung der symptothermalen Methode. Denke aber daran, dass diese App von Menschen gemacht wird und Menschen Fehler machen. Hinterfrage Ergebnisse immer selbst!",
+        "title": "Denke immer selbst mit"
+      },
+      "title": "Über",
+      "version": {
+        "title": "Version"
+      }
+    },
+    "info": {
+      "title": "Info"
+    },
+    "license": {
+      "text": "Copyright (C) {{currentYear}} Heart of Code e.V.\n\nDieses Programm wird in der Hoffnung verteilt, dass es nützlich sein wird, aber OHNE JEDE GEWÄHRLEISTUNG.",
+      "title": "drip. eine Open-Source Zyklus-App"
+    },
+    "menuItems": {
+      "about": "Über",
+      "license": "Lizenz",
+      "privacyPolicy": "Datenschutzbestimmungen",
+      "settings": "Einstellungen"
+    },
+    "privacyPolicy": {
+      "title": "Datenschutzbestimmungen",
+      "information": {
+        "text": "Diese Datenschutzbestimmungen gilt für die App „drip period & cycle tracker“, entwickelt von Heart of Code e.V., Mariannenplatz 2a, 10997 Berlin, Deutschland.",
+        "title": "App- und Entwicklerinformationen"
+      },
+      "intro": {
+        "text": "Diese Datenschutzbestimmungen erläutert, wie die App deine Daten schützt.",
+        "title": "Einleitung"
+      },
+      "dataUse": {
+        "text": "drip respektiert deine Privatsphäre. Wir sammeln, speichern oder teilen keine Nutzungsdaten. Es gibt keine Werbung und kein Tracking.",
+        "title": "Datennutzung"
+      },
+      "permissions": {
+        "text": "Für Erinnerungen benötigt drip Benachrichtigungsrechte.",
+        "title": "Berechtigungen"
+      },
+      "transparency": {
+        "text": "Du kannst den Quellcode von drip einsehen, um die Angaben zu überprüfen.",
+        "title": "Transparenz"
+      },
+      "lastUpdated": {
+        "text": "Diese Richtlinie wurde zuletzt am 26. August 2026 aktualisiert",
+        "title": ""
+      }
+    },
+    "settings": {
+      "customization": {
+        "fertilityPhases": {
+          "description": "Wenn du Blutung, Temperatur und Schleim/Muttermund eingibst, berechnet drip deine Zyklusphasen.",
+          "disabledModal": {
+            "description": "Aktiviere bitte sowohl Temperatur- als auch Schleim-/Muttermund-Tracking oben.",
+            "title": "Deaktiviert"
+          },
+          "off": "Wenn aktiviert, zeigt drip Fruchtbarkeitsinformationen an.",
+          "on": "Wenn deaktiviert, zeigt drip keine Fruchtbarkeitsinformationen an.",
+          "title": "Berechnung der Fruchtbarkeitsphasen"
+        },
+        "infertileDaysInfo": {
+          "note": "drip wendet die symptothermale Methode zur Berechnung unfruchtbarer Tage am Zyklusanfang an.",
+          "title": "Unfruchtbare Tage am Zyklusanfang"
+        },
+        "periodPrediction": {
+          "off": "Es werden keine Vorhersagen angezeigt.",
+          "on": "drip sagt die nächsten 3 Perioden voraus, wenn mindestens 3 vollständige Zyklen erfasst wurden.",
+          "title": "Periodenvorhersagen"
+        },
+        "secondarySymptom": {
+          "alert": {
+            "textFertilityTrackingDisabled": "Bitte aktiviere zuerst die entsprechenden Kategorien oben.",
+            "textMissingSecondarySymptoms": "Beide Symptome müssen aktiviert sein.",
+            "title": "Deaktiviert"
+          },
+          "text": "Wähle dein bevorzugtes zweites Symptom:",
+          "title": "Zweites Symptom"
+        },
+        "temperatureScale": {
+          "description": "Passe den Bereich der Temperaturskala an.",
+          "disabled": {
+            "description": "Aktiviere zuerst das Temperatur-Tracking oben.",
+            "title": "Deaktiviert"
+          },
+          "saveError": "Fehler beim Speichern",
+          "title": "Temperaturskala"
+        },
+        "title": "Anpassung",
+        "titleSymptoThermalMethod": "Einstellungen der symptothermalen Methode",
+        "trackingCategories": {
+          "title": "Tracking-Kategorien"
+        }
+      },
+      "data": {
+        "delete": {
+          "dialog": {
+            "cancel": "Abbrechen",
+            "confirm": "App-Daten dauerhaft löschen",
+            "message": "Das Löschen kann nicht rückgängig gemacht werden.",
+            "title": "App-Daten von diesem Telefon löschen?"
+          },
+          "error": {
+            "delete": "Fehler beim Löschen",
+            "noData": "Keine Daten zum Löschen vorhanden"
+          },
+          "subTitle": "App-Daten von diesem Telefon löschen",
+          "success": {
+            "message": "Daten erfolgreich gelöscht"
+          },
+          "title": "App-Daten löschen"
+        },
+        "export": {
+          "button": "Daten exportieren",
+          "error": {
+            "conversionFailed": "Konvertierung fehlgeschlagen",
+            "noData": "Keine Daten zum Exportieren",
+            "sharingFailed": "Teilen fehlgeschlagen"
+          },
+          "text": "Daten im CSV-Format exportieren",
+          "title": "Mein drip Daten-Export"
+        },
+        "import": {
+          "button": "Daten importieren",
+          "dialog": {
+            "cancel": "Abbrechen",
+            "delete": "Importieren und bestehende löschen",
+            "message": "Wähle eine Importoption:",
+            "replace": "Importieren und ersetzen",
+            "title": "Bestehende Daten behalten?"
+          },
+          "error": {
+            "couldNotOpenFile": "Datei konnte nicht geöffnet werden",
+            "futureEdit": "Zukünftige Tage dürfen nur Notizen enthalten",
+            "incorrectColumns": "Erwartete CSV-Spalten: {{incorrectColumns}}",
+            "noDataImported": "{{message}}\n\nEs wurden keine Daten importiert"
+          },
+          "segmentExplainer": "Daten im CSV-Format importieren",
+          "success": {
+            "message": "Daten erfolgreich importiert",
+            "title": "Erfolg"
+          }
+        }
+      },
+      "language": {
+        "languages": {
+          "de-DE": "Deutsch",
+          "en-US": "Englisch",
+          "fr-FR": "Französisch"
+        },
+        "restartReminder": "Bitte starte die App nach dem Sprachwechsel neu, um sicherzustellen, dass alle Änderungen vollständig übernommen werden.",
+        "title": "Sprache"
+      },
+      "menuItem": {
+        "customization": {
+          "name": "Anpassung",
+          "text": "Lage festlegen, wie du drip nutzen möchtest"
+        },
+        "dataManagement": {
+          "name": "Daten",
+          "text": "Daten importieren, exportieren oder löschen"
+        },
+        "info": {
+          "name": "Info",
+          "text": "Erfahre mehr über die Funktionsweise von drip"
+        },
+        "language": {
+          "name": "Sprache",
+          "text": "Sprache wechseln"
+        },
+        "password": {
+          "name": "Passwort",
+          "text": "Passwort festlegen, ändern oder löschen"
+        },
+        "reminders": {
+          "name": "Erinnerungen",
+          "text": "Erinnerungen ein-/ausschalten"
+        }
+      },
+      "reminders": {
+        "periodReminder": {
+          "alert": {
+            "text": "Aktiviere bitte zuerst Periodenvorhersagen.",
+            "title": "Periodenvorhersagen ausgeschaltet"
+          },
+          "notification": "Deine nächste Periode beginnt voraussichtlich in {{advanceNoticeDays}} bis {{daysToEndOfPrediction}} Tagen.",
+          "reminderText": "Erinnerung gesetzt für $t(shared.day) vor dem voraussichtlichen Periodenbeginn.",
+          "reminderTextDisabled": "Erinnerung vor Periodenbeginn festlegen.",
+          "title": "Erinnerung nächste Periode"
+        },
+        "temperatureReminder": {
+          "alert": {
+            "text": "Aktiviere bitte zuerst das Temperatur-Tracking.",
+            "title": "Temperatur ausgeschaltet"
+          },
+          "noTimeSet": "Uhrzeit für tägliche Temperaturerinnerung festlegen",
+          "notification": "Morgen-Temperatur eintragen",
+          "timeSet": "Tägliche Erinnerung gesetzt für {{time}}",
+          "title": "Temperaturerinnerung"
+        },
+        "pillReminder": {
+          "noTimeSet": "Uhrzeit für tägliche Pillenerinnerung festlegen",
+          "notification": "Zeit für die Pille",
+          "timeSet": "Tägliche Erinnerung gesetzt für {{time}}",
+          "title": "Pillenerinnerung"
+        },
+        "mucusReminder": {
+          "alert": {
+            "text": "Aktiviere bitte zuerst das Zervikalschleim-Tracking in den Anpassungseinstellungen.",
+            "title": "Zervikalschleim ausgeschaltet"
+          },
+          "noTimeSet": "Erinnerungen zur Schleimbeobachtung festlegen (1-3 Mal täglich)",
+          "timeSet_one": "1 tägliche Erinnerung um {{time}}",
+          "timeSet_other": "{{count}} tägliche Erinnerungen um {{times}}",
+          "notification": "Zervikalschleim beobachten",
+          "frequency": "Erinnerungen pro Tag",
+          "reminderTime": "Erinnerung {{number}}",
+          "title": "Zervikalschleim-Erinnerung"
+        }
+      },
+      "title": "Einstellungen"
+    }
+  },
+  "stats": {
+    "details": {
+      "bleedingDays": "Blutung",
+      "cycleLength": "Zykluslänge",
+      "cycleStart": "Zyklusbeginn"
+    },
+    "footnote": "Basierend auf der Standardabweichung berechnet drip die Spanne für die nächsten 3 Zyklen.",
+    "intro": "Basisstatistiken über deine Zykluslängen.",
+    "noData": "Mindestens ein abgeschlossener Zyklus ist erforderlich.",
+    "overview": {
+      "average": "Durchschnittlicher Zyklus",
+      "completedCycles": "abgeschlossene\nZyklen",
+      "days": "Tage",
+      "max": "Längster",
+      "min": "Kürzester",
+      "standardDeviation": "Standard-\nabweichung"
+    },
+    "showStats": "Periodendetails anzeigen"
+  },
+  "symptoms": {
+    "bleeding": "Blutung",
+    "cervix": "Muttermund",
+    "desire": "Lust",
+    "mood": "Stimmung",
+    "mucus": "Zervixschleim",
+    "note": "Notiz",
+    "pain": "Schmerzen",
+    "sex": "Sex",
+    "temperature": "Temperatur"
+  }
+}

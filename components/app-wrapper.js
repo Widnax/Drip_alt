@@ -7,6 +7,7 @@ import {
   getLicenseFlag,
   saveEncryptionFlag,
   getLanguage,
+  saveLanguage,
 } from '../local-storage'
 import { openDb } from '../db'
 
@@ -14,11 +15,13 @@ import App from './app'
 import AppLoadingView from './common/app-loading'
 import AppStatusBar from './common/app-status-bar'
 import AcceptLicense from './accept-license'
+import SelectLanguageOnboarding from './select-language-onboarding'
 import PasswordPrompt from './password-prompt'
 
 export default function AppWrapper() {
   const [isLoading, setIsLoading] = useState(true)
   const [isLicenseAccepted, setIsLicenseAccepted] = useState(false)
+  const [isLanguageChosen, setIsLanguageChosen] = useState(false)
   const [isDbEncrypted, setIsDbEncrypted] = useState(false)
 
   const checkIsLicenseAccepted = async () => {
@@ -30,6 +33,7 @@ export default function AppWrapper() {
     const storedLanguage = await getLanguage()
     if (storedLanguage) {
       i18n.changeLanguage(storedLanguage)
+      setIsLanguageChosen(true)
     }
   }
 
@@ -57,6 +61,18 @@ export default function AppWrapper() {
 
     if (!isLicenseAccepted) {
       return <AcceptLicense setLicense={() => setIsLicenseAccepted(true)} />
+    }
+
+    if (!isLanguageChosen) {
+      return (
+        <SelectLanguageOnboarding
+          onSelectLanguage={(lang) => {
+            i18n.changeLanguage(lang)
+            saveLanguage(lang)
+            setIsLanguageChosen(true)
+          }}
+        />
+      )
     }
 
     if (isDbEncrypted) {

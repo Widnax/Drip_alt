@@ -33,7 +33,17 @@ export function determinePredictionText(bleedingPrediction, t) {
   return t('cycleDay.bleedingPrediction.day', { count: daysToEnd })
 }
 
-export function getOrdinalSuffix(num) {
+export function getOrdinalSuffix(num, lang = 'en') {
+  const langCode = lang ? lang.split('-')[0] : 'en'
+
+  if (langCode === 'fr') {
+    return num === 1 ? 'er' : 'e'
+  }
+
+  if (langCode === 'de') {
+    return '.'
+  }
+
   const j = num % 10
   const k = num % 100
 
@@ -52,6 +62,6 @@ export function getOrdinalSuffix(num) {
   return 'th'
 }
 
-export function formatWithOrdinalSuffix(num) {
-  return num + getOrdinalSuffix(num)
+export function formatWithOrdinalSuffix(num, lang = 'en') {
+  return num + getOrdinalSuffix(num, lang)
 }

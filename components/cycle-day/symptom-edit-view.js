@@ -233,7 +233,9 @@ SymptomEditView.propTypes = {
 const styles = StyleSheet.create({
   buttonsContainer: {
     ...Containers.rowContainer,
-    paddingHorizontal: Spacing.base,
+    flexWrap: 'wrap',
+    justifyContent: 'space-around',
+    paddingHorizontal: Spacing.small,
     paddingBottom: Spacing.base,
   },
   input: {

@@ -3,6 +3,8 @@ import notifee, { EventType, type Notification } from '@notifee/react-native'
 import NotificationService from './notification-service'
 import { setupPeriodNotifications } from './period.ts'
 import { setupTemperatureNotifications } from './temperature.ts'
+import { setupPillNotifications } from './pill.ts'
+import { setupMucusNotifications } from './mucus.ts'
 import { Platform } from 'react-native'
 import { NavigationActions, NotificationData } from './types'
 import { LocalDate } from '@js-joda/core'
@@ -24,6 +26,8 @@ const useNotificationSetup = (): void => {
 
       await setupPeriodNotifications()
       await setupTemperatureNotifications()
+      await setupPillNotifications()
+      await setupMucusNotifications()
     }
 
     setup().catch(console.error)

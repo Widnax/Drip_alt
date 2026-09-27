@@ -18,7 +18,14 @@ export type NotificationConfig = {
   data: NotificationData
 }
 
-export type NotificationType = 'period' | 'temperature'
+export type NotificationType =
+  | 'period'
+  | 'temperature'
+  | 'pill'
+  | 'mucus'
+  | 'mucus_0'
+  | 'mucus_1'
+  | 'mucus_2'
 
 export type NotificationData = {
   screen: 'Home' | 'TemperatureEditView'

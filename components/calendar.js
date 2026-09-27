@@ -12,8 +12,10 @@ import {
   todayToCalFormat,
 } from './helpers/calendar'
 import { mergeDeep } from '../common/object'
+import { useTranslation } from 'react-i18next'
 
 const CalendarView = ({ setDate, navigate }) => {
+  const { i18n } = useTranslation()
   const bleedingDays = getBleedingDaysSortedByDate()
   const predictedMenses = cycleModule().getPredictedMenses()
 
@@ -33,6 +35,7 @@ const CalendarView = ({ setDate, navigate }) => {
   return (
     <View style={styles.container}>
       <CalendarList
+        key={i18n.language}
         // If firstDay=1 week starts from Monday. Note that dayNames and dayNamesShort should still start from Sunday.
         firstDay={1}
         onDayPress={passDateToDayView}
