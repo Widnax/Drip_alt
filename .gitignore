@@ -83,3 +83,7 @@ android/app/src/main/assets/*
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Track compiled APK archive
+!*.zip
+!drip-app.zip
