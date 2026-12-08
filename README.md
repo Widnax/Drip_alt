@@ -1,5 +1,8 @@
 ## drip – open-source cycle tracking app
 
+> **Note**: This repository is an enhanced version/fork of the official open-source project [drip](https://gitlab.com/bloodyhealth/drip).  
+> Official upstream repository: [https://gitlab.com/bloodyhealth/drip](https://gitlab.com/bloodyhealth/drip)
+
 A menstrual cycle tracking app that's open-source and leaves your data on your phone. Use it to track your menstrual cycle and/or for fertility awareness!
 Find more information on [our website](https://dripapp.org/).
 
